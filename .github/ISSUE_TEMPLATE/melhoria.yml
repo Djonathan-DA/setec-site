@@ -1,0 +1,15 @@
+name: Melhoria
+description: Nova funcionalidade, otimização ou ajuste de conteúdo
+labels: [enhancement]
+body:
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: Objetivo
+      description: O que melhora e para quem.
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Critério de pronto

@@ -1,0 +1,15 @@
+{
+  "name": "setec-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Site institucional da Setec Segurança e Energia (página única estática).",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "npx --yes serve@14 src -l 5173",
+    "check": "node scripts/check-assets.mjs",
+    "lint": "npx --yes html-validate@9 src/index.html",
+    "test": "npm run check && npm run lint"
+  }
+}

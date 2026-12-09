@@ -1,0 +1,25 @@
+name: Bug
+description: Algo não funciona ou aparece errado
+labels: [bug]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu
+      description: O que você viu e o que esperava ver.
+    validations:
+      required: true
+  - type: input
+    id: onde
+    attributes:
+      label: Seção da página
+      placeholder: "Ex.: hero, formulário, FAQ"
+  - type: dropdown
+    id: dispositivo
+    attributes:
+      label: Dispositivo
+      options: [iPhone, Android, Desktop, Tablet]
+  - type: textarea
+    id: capturas
+    attributes:
+      label: Capturas de tela

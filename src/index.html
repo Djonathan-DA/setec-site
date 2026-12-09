@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Setec Segurança e Energia | Protege de noite. Energiza de dia.</title>
+<meta name="description" content="Há mais de 26 anos protegendo patrimônios e gerando energia. Monitoramento 24h, portaria remota, usinas fotovoltaicas, armazenamento e eletropostos. Agende um diagnóstico privado.">
+<meta name="theme-color" content="#161d20">
+<link rel="preload" href="assets/fonts/clash-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/general-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/hero-poster.jpg">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('rm');</script>
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- PRELOADER -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__mark"><img src="assets/mark.png" alt="" width="110" height="129"></div>
+  <p class="loader__word">Nós geramos confiança</p>
+  <p class="loader__count"><span id="count">0</span></p>
+</div>
+
+<div class="cursor" aria-hidden="true"><span></span></div>
+
+<header class="top" id="top">
+  <a href="#inicio" class="top__logo" aria-label="Setec, início"><img src="assets/logo.png" alt="Setec" width="600" height="129"></a>
+  <nav class="top__nav" aria-label="Seções">
+    <a href="#frentes">Soluções</a>
+    <a href="#cases">Cases</a>
+    <a href="#metodo">Método</a>
+    <a href="#sede">Sede</a>
+  </nav>
+  <a href="#diagnostico" class="top__cta magnetic"><span>Diagnóstico</span></a>
+  <button class="top__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<nav class="menu" id="menu" aria-label="Principal" hidden>
+  <ul>
+    <li><a href="#frentes">Segurança</a></li>
+    <li><a href="#energia">Energia</a></li>
+    <li><a href="#cases">Cases</a></li>
+    <li><a href="#metodo">Método</a></li>
+    <li><a href="#sede">Visite a sede</a></li>
+  </ul>
+  <div class="menu__foot">
+    <a href="#diagnostico" class="btn btn--light"><span>Agendar diagnóstico</span></a>
+    <a class="menu__small" href="https://via.boleto.cloud/acesso/setec" target="_blank" rel="noopener">Área do cliente: 2ª via de boleto</a>
+  </div>
+</nav>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero__pin">
+    <canvas class="hero__field" id="field" aria-hidden="true"></canvas>
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="hero__meta" aria-hidden="true">
+      <span class="hero__live"><i class="dot"></i><span id="status">Central em operação</span></span>
+      <time id="clock">00:00:00</time>
+    </div>
+
+    <h1 class="hero__title" id="hero-title">
+      <span class="row r1"><span class="w">Protege</span><span class="pill pill--night" id="pill-night" aria-hidden="true"><video src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video></span></span>
+      <span class="row r2"><span class="w">de noite.</span></span>
+      <span class="row r3"><span class="pill pill--day" aria-hidden="true"><img src="assets/usina.webp" alt="" width="1400" height="934"></span><span class="w">Energiza</span></span>
+      <span class="row r4"><span class="w">de dia.</span></span>
+    </h1>
+
+    <div class="hero__foot">
+      <p class="hero__lead">Segurança 24 horas e energia solar com engenharia própria. Há mais de 26 anos, um só grupo cuidando do seu patrimônio.</p>
+      <div class="hero__actions">
+        <a href="#diagnostico" class="btn btn--primary magnetic"><span>Agendar diagnóstico privado</span></a>
+        <span class="hero__scroll" aria-hidden="true"><i></i>Role</span>
+      </div>
+    </div>
+
+    <div class="hero__expand" id="expand" aria-hidden="true">
+      <video src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+      <div class="hero__expand-shade"></div>
+      <p class="hero__expand-txt"><span>Uma central</span> <span>que nunca dorme.</span></p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Monitoramento 24h</span><img src="assets/mark.png" alt=""><span>Usinas fotovoltaicas</span><img src="assets/mark.png" alt=""><span>Portaria remota</span><img src="assets/mark.png" alt=""><span>Armazenamento BESS</span><img src="assets/mark.png" alt=""><span>Eletropostos</span><img src="assets/mark.png" alt=""><span>Cerca elétrica</span><img src="assets/mark.png" alt="">
+  </div>
+</div>
+
+<section class="creds sec" aria-label="Credenciais">
+  <dl class="creds__grid">
+    <div><dd><span data-count="26" data-prefix="+">+26</span></dd><dt>anos no mercado brasileiro</dt></div>
+    <div><dd><span data-count="10000" data-prefix="+">+10.000</span></dd><dt>clientes ativos</dt></div>
+    <div><dd><span data-count="100" data-suffix="%">100%</span></dd><dt>dos estados atendidos</dt></div>
+    <div><dd><span>STF</span></dd><dt>abastecido por usina implantada pela Setec</dt></div>
+  </dl>
+</section>
+
+<section class="manifesto sec sec--light" aria-label="Manifesto">
+  <div class="wrap">
+    <p class="manifesto__txt" id="manifesto">Quem tem muito a proteger não quer coordenar cinco fornecedores. Na Setec, a mesma engenharia que vigia a sua casa à noite projeta a usina que paga a sua conta de dia. Um contrato. Um consultor. Uma central que nunca dorme.</p>
+    <a href="#diagnostico" class="link">Conhecer o diagnóstico privado</a>
+  </div>
+</section>
+
+<section class="fronts" id="frentes" aria-labelledby="fronts-title">
+  <div class="wrap fronts__head">
+    <h2 id="fronts-title" class="h2 split">Duas frentes. A mesma exigência.</h2>
+  </div>
+
+  <article class="card" id="seguranca">
+    <div class="card__inner">
+      <div class="card__top">
+        <span class="card__idx">01</span>
+        <h3 class="card__title">Segurança</h3>
+      </div>
+      <figure class="card__img"><img src="assets/central.webp" alt="Operador da central Setec acompanhando câmeras à noite" loading="lazy" width="1100" height="619"></figure>
+      <div class="card__body">
+        <p class="card__lead">Olhos atentos 24 horas, resposta em minutos e cada acesso registrado. Para quem não admite surpresa.</p>
+        <ul class="card__list">
+          <li>Monitoramento 24h</li><li>Portaria remota</li><li>Alarme e câmeras</li><li>Cerca elétrica</li><li>Rua monitorada</li><li>Rastreamento veicular</li>
+        </ul>
+        <a href="#diagnostico" class="link" data-interest="Segurança">Diagnóstico de segurança</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card card--sun" id="energia">
+    <div class="card__inner">
+      <div class="card__top">
+        <span class="card__idx">02</span>
+        <h3 class="card__title">Energia</h3>
+      </div>
+      <figure class="card__img"><img src="assets/infra.webp" alt="Engenheira da Setec Energia inspecionando painéis solares" loading="lazy" width="1400" height="933"></figure>
+      <div class="card__body">
+        <p class="card__lead">Energia limpa projetada, implantada e operada por engenharia própria. Da sua casa à usina de um tribunal superior.</p>
+        <ul class="card__list">
+          <li>Usinas fotovoltaicas</li><li>Armazenamento BESS</li><li>Eletropostos</li><li>Operação e manutenção</li><li>Comercialização de energia</li>
+        </ul>
+        <a href="#diagnostico" class="link" data-interest="Energia solar">Estudo de energia</a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<div class="velo" aria-hidden="true">
+  <div class="velo__row"><span>Nós geramos confiança</span><span>Nós geramos confiança</span><span>Nós geramos confiança</span></div>
+</div>
+
+<section class="who sec" aria-labelledby="who-title">
+  <div class="who__pin">
+    <div class="wrap who__head">
+      <h2 id="who-title" class="h2 split">Feito para quem não pode parar.</h2>
+      <p class="who__hint">Deslize</p>
+    </div>
+    <div class="who__rail" id="who-rail">
+      <article class="who__item">
+        <figure><img src="assets/eletroposto.webp" alt="Eletroposto Setec em área residencial com paisagismo" loading="lazy" width="1050" height="1400"></figure>
+        <h3>Residências de alto padrão</h3>
+        <p>Casa protegida enquanto você viaja, energia solar que paga a própria conta e recarga do carro elétrico na garagem.</p>
+      </article>
+      <article class="who__item">
+        <figure><img src="assets/rua.webp" alt="Mapa de Brasília com ruas e condomínios monitorados pela Setec" loading="lazy" width="884" height="985"></figure>
+        <h3>Condomínios</h3>
+        <p>Portaria remota, câmeras nas áreas comuns e usina compartilhada para reduzir a taxa condominial sem abrir mão de segurança.</p>
+      </article>
+      <article class="who__item">
+        <figure><img src="assets/sede.webp" alt="Frota Setec em frente à sede em Brasília" loading="lazy" width="1400" height="933"></figure>
+        <h3>Empresas e indústrias</h3>
+        <p>Perímetro, frota e energia sob um só contrato. Menos perdas, menos custo operacional e continuidade garantida.</p>
+      </article>
+      <article class="who__item">
+        <figure><img src="assets/usina.webp" alt="Técnico caminhando entre painéis de uma usina solar" loading="lazy" width="1400" height="934"></figure>
+        <h3>Setor público</h3>
+        <p>Projetos de grande escala com corpo técnico especialista, processos transparentes e proteção de dados.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cases sec sec--light" id="cases" aria-labelledby="cases-title">
+  <div class="wrap">
+    <h2 id="cases-title" class="h2 split">Quem confia na Setec.</h2>
+  </div>
+  <article class="case">
+    <figure class="case__img"><img src="assets/case-stf.webp" alt="Usina fotovoltaica CEB e Terracap vista de cima" loading="lazy" width="1200" height="900"></figure>
+    <div class="case__body">
+      <p class="case__tag">Usina CEB e Terracap</p>
+      <h3>A energia do Supremo Tribunal Federal.</h3>
+      <p>Implantação completa da usina fotovoltaica que atende a demanda energética do STF, no padrão exigido pela mais alta corte do país.</p>
+    </div>
+  </article>
+  <article class="case case--b">
+    <figure class="case__img"><img src="assets/case-sest.webp" alt="Unidade do SEST SENAT vista de cima" loading="lazy" width="1200" height="900"></figure>
+    <div class="case__body">
+      <p class="case__tag">SEST SENAT</p>
+      <h3>Mais de 10 usinas pelo Brasil.</h3>
+      <p>Usinas fotovoltaicas em implantação em diferentes regiões do país, com a mesma equipe técnica e o mesmo padrão de entrega.</p>
+    </div>
+  </article>
+</section>
+
+<section class="method sec" id="metodo" aria-labelledby="method-title">
+  <div class="wrap">
+    <h2 id="method-title" class="h2 split">Como trabalhamos.</h2>
+    <ol class="method__list" id="steps">
+      <li><h3>Diagnóstico privado</h3><p>Um consultor visita o imóvel ou a operação, entende riscos, consumo e rotina, e ouve o que você espera.</p></li>
+      <li><h3>Projeto de engenharia</h3><p>Você recebe um projeto sob medida, com equipamentos, prazos e o retorno esperado do investimento em energia.</p></li>
+      <li><h3>Implantação</h3><p>Equipe técnica própria instala, testa e entrega tudo funcionando, com o mínimo de interferência na sua rotina.</p></li>
+      <li><h3>Operação contínua</h3><p>A central assume a vigilância 24h e a engenharia acompanha a geração. Você só acompanha os resultados.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq sec" aria-labelledby="faq-title">
+  <div class="wrap faq__wrap">
+    <h2 id="faq-title" class="h2 split">Perguntas frequentes.</h2>
+    <div class="faq__list">
+      <details><summary>Energia solar faz sentido para uma casa de alto padrão?</summary><div><p>Casas com piscina aquecida, climatização e carro elétrico têm contas altas, e é exatamente aí que a energia solar traz o maior retorno. No diagnóstico, mostramos a economia estimada com base no seu consumo real.</p></div></details>
+      <details><summary>Posso contratar segurança e energia juntos?</summary><div><p>Sim, e essa é a grande vantagem. Um único contrato, um único consultor e uma engenharia que integra câmeras, alarmes, painéis, baterias e eletropostos.</p></div></details>
+      <details><summary>O que acontece quando o alarme dispara?</summary><div><p>A central recebe o sinal na hora, confere as câmeras e liga para você ou para seus contatos de confiança. Se a ocorrência for real, a polícia é acionada.</p></div></details>
+      <details><summary>E se faltar energia da rede?</summary><div><p>Com armazenamento BESS, sua casa ou operação continua funcionando, inclusive o sistema de segurança. Dimensionamos as baterias para o que não pode desligar.</p></div></details>
+      <details><summary>Preciso comprar os equipamentos de segurança?</summary><div><p>Não necessariamente. Oferecemos aluguel, comodato ou compra, e também monitoramos sistemas que você já tem.</p></div></details>
+      <details><summary>Vocês atendem fora de Brasília?</summary><div><p>Segurança eletrônica em Brasília e região. Projetos de energia em todo o Brasil, com equipe técnica nacional.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="lead sec sec--light" id="diagnostico" aria-labelledby="lead-title">
+  <div class="wrap lead__wrap">
+    <div class="lead__intro">
+      <h2 id="lead-title" class="h2 split">Agende seu diagnóstico privado.</h2>
+      <p class="lead__sub">Sem custo e sem compromisso. Um consultor entra em contato para marcar a visita no melhor horário para você.</p>
+    </div>
+
+    <form class="form" id="form" novalidate>
+      <fieldset class="chips" data-group="interesse">
+        <legend>Seu interesse</legend>
+        <label><input type="radio" name="interesse" value="Segurança"><span>Segurança</span></label>
+        <label><input type="radio" name="interesse" value="Energia solar"><span>Energia solar</span></label>
+        <label><input type="radio" name="interesse" value="Segurança e energia"><span>Os dois</span></label>
+        <p class="err">Escolha uma opção.</p>
+      </fieldset>
+
+      <fieldset class="chips" data-group="perfil">
+        <legend>Para</legend>
+        <label><input type="radio" name="perfil" value="Residência"><span>Residência</span></label>
+        <label><input type="radio" name="perfil" value="Condomínio"><span>Condomínio</span></label>
+        <label><input type="radio" name="perfil" value="Empresa"><span>Empresa</span></label>
+        <label><input type="radio" name="perfil" value="Setor público"><span>Setor público</span></label>
+        <p class="err">Escolha uma opção.</p>
+      </fieldset>
+
+      <div class="field field--full">
+        <label for="conta">Conta de luz mensal <small>(ajuda a dimensionar o projeto)</small></label>
+        <div class="select">
+          <select id="conta" name="conta">
+            <option value="">Prefiro não informar</option>
+            <option>Até R$ 1.000</option>
+            <option>De R$ 1.000 a R$ 3.000</option>
+            <option>De R$ 3.000 a R$ 10.000</option>
+            <option>Acima de R$ 10.000</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" autocomplete="name">
+        <p class="err">Informe seu nome.</p>
+      </div>
+
+      <div class="field">
+        <label for="tel">WhatsApp</label>
+        <input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 99999-9999">
+        <p class="err">Informe um WhatsApp com DDD.</p>
+      </div>
+
+      <div class="field field--full">
+        <label for="local">Bairro ou cidade</label>
+        <input type="text" id="local" name="local" autocomplete="address-level2" placeholder="Ex.: Lago Sul">
+      </div>
+
+      <button class="btn btn--primary btn--block magnetic" type="submit"><span>Solicitar diagnóstico</span></button>
+      <p class="form__note">Seus dados ficam com a Setec e são usados só para este atendimento, conforme a LGPD.</p>
+    </form>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>
+      <h3>Diagnóstico solicitado.</h3>
+      <p>Abrimos o WhatsApp com seus dados. Toque em enviar e um consultor confirma a visita com você.</p>
+      <a class="btn btn--line-dark" id="done-wa" href="#" target="_blank" rel="noopener">Abrir o WhatsApp novamente</a>
+    </div>
+  </div>
+</section>
+
+<section class="hq sec" id="sede" aria-labelledby="hq-title">
+  <div class="wrap hq__wrap">
+    <figure class="hq__img"><img src="assets/sede.webp" alt="Fachada da sede Setec Segurança e Energia em Brasília" loading="lazy" width="1400" height="933"></figure>
+    <div class="hq__body">
+      <h2 id="hq-title" class="h2 split">Venha conhecer a sede.</h2>
+      <p>Veja a central de monitoramento e as soluções de energia funcionando, com um especialista ao seu lado.</p>
+      <address><b>Edifício Setec</b>SHN Quadra 3, Lote C, Asa Norte, Brasília, DF<br>Segunda a sexta, das 8h às 18h</address>
+      <div class="hq__actions">
+        <a class="btn btn--light magnetic" href="https://maps.app.goo.gl/mqQpN4ReK5PvT2cZ6" target="_blank" rel="noopener"><span>Como chegar</span></a>
+        <a class="btn btn--line" href="#diagnostico"><span>Agendar visita</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__cols">
+      <div><h4>Segurança</h4><a href="tel:+556121054222">(61)&nbsp;2105&#8209;4222</a><a href="mailto:contato@setec.seg.br">contato@setec.seg.br</a></div>
+      <div><h4>Energia</h4><a href="tel:+556121054220">(61)&nbsp;2105&#8209;4220</a><a href="mailto:comercial@setecenergia.com.br">comercial@setecenergia.com.br</a></div>
+      <div><h4>Clientes</h4><a href="https://via.boleto.cloud/acesso/setec" target="_blank" rel="noopener">2ª via de boleto</a><a href="mailto:ouvidoria@setec.seg.br">Ouvidoria</a></div>
+      <div><h4>Grupo</h4><a href="https://www.setecenergia.com.br" target="_blank" rel="noopener">Setec Energia</a><a href="https://setec.seg.br/includes/compliance.php" target="_blank" rel="noopener">Compliance</a><a href="https://www.gtidf.online" target="_blank" rel="noopener">Intranet</a><a href="https://www.instagram.com/gruposetec/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+    <div class="foot__big"><img src="assets/logo.png" alt="Setec" width="600" height="129" loading="lazy"></div>
+    <p class="foot__legal"><span>© 2026 Grupo Setec. Brasília, DF.</span><span>Nós geramos confiança.</span></p>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-hidden="true">
+  <a href="#diagnostico" class="btn btn--primary" tabindex="-1"><span>Agendar diagnóstico</span></a>
+  <a href="https://wa.me/556121054222" class="dock__wa" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" tabindex="-1">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>
+  </a>
+</div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/SplitText.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

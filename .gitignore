@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+.vercel/
+.env*
+*.log
+# Originais pesados e folhas de revisão ficam fora do repositório
+_orig/
+_review/
